@@ -29,11 +29,23 @@ function gotResults(error, results) {
 
     if (results[0].label == "Clap") {
       img.src = 'clap.gif';
+      img1.src = 'x.png';
+      img2.src = 'x.png';
+      img3.src = 'x.png';
     } else if (results[0].label == "Bell") {
-      img1.src = 'bell.gif';
+      img.src = 'x.png';
+      img1.src = 'x.png';
+      img2.src = 'bell.gif';
+      img3.src = 'x.png';
     } else if (results[0].label == "Snapping") {
-      img2.src = 'snap.gif';
+      img.src = 'x.png';
+      img1.src = 'snap.gif';
+      img2.src = 'x.png';
+      img3.src = 'x.png';
     }else{
+      img.src = 'x.png';
+      img1.src = 'x.png';
+      img2.src = 'x.png';
       img3.src = 'no.gif';
     }
   }
